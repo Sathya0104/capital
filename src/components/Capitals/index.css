@@ -1,0 +1,28 @@
+/* Write your CSS here */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #93c5fd;
+}
+.main-container {
+  background-color: #f8fafc;
+  width: 50%;
+  padding: 30px;
+  border-radius: 15px;
+  border: solid, 2px, #cbd2d9;
+}
+.inner-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.capital {
+  display: flex;
+  justify-content: center;
+}
+.left {
+  margin-left: 10px;
+}
